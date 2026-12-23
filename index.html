@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090b18">
+
+    <title>Ultimate Tic Tac Toe</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <header class="header">
+            <div class="logo">✦ NEON ARENA</div>
+            <h1>ULTIMATE <span>TIC TAC TOE</span></h1>
+            <p>Challenge your mind. Own the board.</p>
+        </header>
+
+        <section class="game-panel">
+
+            <div class="mode-selector">
+                <button class="mode-btn active" id="twoPlayer">
+                    2 Players
+                </button>
+                <button class="mode-btn" id="computer">
+                    Vs Computer
+                </button>
+            </div>
+
+            <div class="scoreboard">
+                <div class="score-card x-card">
+                    <span class="player-symbol">X</span>
+                    <span class="player-name">PLAYER X</span>
+                    <strong id="scoreX">0</strong>
+                </div>
+
+                <div class="score-card draw-card">
+                    <span class="player-symbol">=</span>
+                    <span class="player-name">DRAWS</span>
+                    <strong id="scoreDraw">0</strong>
+                </div>
+
+                <div class="score-card o-card">
+                    <span class="player-symbol">O</span>
+                    <span class="player-name">PLAYER O</span>
+                    <strong id="scoreO">0</strong>
+                </div>
+            </div>
+
+            <div class="status-box">
+                <span class="status-dot"></span>
+                <p id="status">Player X's turn</p>
+            </div>
+
+            <div class="board" id="board">
+
+                <button class="cell" data-index="0"></button>
+                <button class="cell" data-index="1"></button>
+                <button class="cell" data-index="2"></button>
+
+                <button class="cell" data-index="3"></button>
+                <button class="cell" data-index="4"></button>
+                <button class="cell" data-index="5"></button>
+
+                <button class="cell" data-index="6"></button>
+                <button class="cell" data-index="7"></button>
+                <button class="cell" data-index="8"></button>
+
+            </div>
+
+            <div class="game-buttons">
+                <button id="resetBtn" class="reset-btn">
+                    ↻ Restart Round
+                </button>
+
+                <button id="newGameBtn" class="new-game-btn">
+                    New Game
+                </button>
+            </div>
+
+        </section>
+
+        <section class="instructions">
+            <h2>HOW TO PLAY</h2>
+
+            <div class="instruction-grid">
+                <div>
+                    <span>01</span>
+                    <p>Choose your game mode.</p>
+                </div>
+
+                <div>
+                    <span>02</span>
+                    <p>Take turns placing X and O.</p>
+                </div>
+
+                <div>
+                    <span>03</span>
+                    <p>Match three symbols to win!</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Designed with ♥ | Ultimate Tic Tac Toe</p>
+            <p>Built using HTML, CSS & JavaScript</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
